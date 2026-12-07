@@ -11,7 +11,7 @@ export const P = {
   email: 'moulikasrinivas45@gmail.com',
   linkedin: 'https://www.linkedin.com/in/moulika-guntupalli-0ab569188',
   linkedinLabel: 'linkedin.com/in/moulika-guntupalli-0ab569188',
-  github: '', // not on the resume - set to a URL to show GitHub buttons
+  github: 'https://github.com/moulikaguntupalli',
   years: 5,
   heroSummary:
     'Backend Developer with 5 years of experience on enterprise and insurance applications where performance, scalability, and reliability matter. Proficient in Java and Spring Boot for backend applications, microservices, and RESTful web services, with hands-on Apache Kafka for asynchronous, real-time data processing.',
